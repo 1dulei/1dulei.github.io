@@ -4,8 +4,8 @@ import { PROFILE } from '../data/siteData';
 ---
 
 <BaseLayout
-  title="简历 · 杜雷 — 高级测试工程师 · AI 质量工程与多端测试架构"
-  description="杜雷 8 年多端软件质量保障与 AI 功能评测简历（51Talk、龙湖集团、红本科技）。"
+  title="简历 · 杜雷 — 高级测试工程师 · AI 质量评测与测试工程化"
+  description="杜雷 6 年+ 多端软件质量保障与 AI 功能评测简历（龙湖集团、红本科技）。"
   lang="zh-CN"
   currentPath="/resume"
   switchHref="/en/resume/"
@@ -257,10 +257,10 @@ import { PROFILE } from '../data/siteData';
     <header class="r-header">
       <div>
         <h1 class="r-name">杜 雷</h1>
-        <div class="r-target">高级测试工程师 · AI 质量工程与多端测试架构</div>
+        <div class="r-target">高级测试工程师 · 多端质量负责人 / AI 应用评测 &amp; Vibe Testing</div>
       </div>
       <div class="r-contact">
-        <div>男 · 28岁（1998） ｜ 8年测试经验 ｜ 北京（完整电话见投递版 PDF）</div>
+        <div>男 · 28岁（1998） ｜ 6年+测试经验 ｜ 北京（完整电话见投递版 PDF）</div>
         <div>
           邮箱：<a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> ｜
           GitHub：<a href={PROFILE.githubUrl} target="_blank" rel="noopener">github.com/1dulei</a> ｜
@@ -272,17 +272,17 @@ import { PROFILE } from '../data/siteData';
     <section class="r-sec">
       <h2 class="r-sec-title">个人概述</h2>
       <p class="r-summary">
-        <strong>8 年多端软件质量保障与测试体系建设经验</strong>（51Talk → 龙湖集团 → 红本科技），具备从 0 到 1 独立搭建四端（Android 智能学习平板端 / 双 Web 后台 / 服务端）全流程质量保障体系及 AI 业务上线验收实战能力。注重<strong>务实防漏测与低维护落地</strong>，并将工作中反复遇到的提测期漏洞、UI 脚本脆弱与提示词退化痛点，脱敏后独立实现为三套轻量开源测试工具（<strong>SpecGate</strong> / <strong>TracePilot</strong> / <strong>EvalGate</strong>）。
+        <strong>6 年+ 多端质量保障与 AI 应用测试经验</strong>。长期独立负责跨端产品从提测准入到上线兜底的全流程质量，支撑 <strong>100+ 次版本平稳交付（0 起少儿内容合规与资损级重大事故）</strong>；主导教育问答、AI 生图与内部 MCP 工具服务上线验收，沉淀 <strong>300+ 条回归评测集并累计拦截 20+ 次退化</strong>；日常深度运用 <strong>Codex / Antigravity</strong> 落地 <strong>Vibe Testing</strong> 提效，独立脱敏开源 3 套轻量测试工具。
       </p>
     </section>
 
     <section class="r-sec">
       <h2 class="r-sec-title">核心测试能力</h2>
       <ul class="r-skill-list">
-        <li><strong>AI 功能评测与提效落地：</strong>熟悉自研问答智能体（Agent）与 AI 生图业务专项测试；掌握回答忠实度（防幻觉超纲）核查、少儿内容合规与敏感词过滤测试、防提示词套取/越狱红队测试及 Prompt 变更退化回归对比；熟练运用大模型辅助需求盲区拆解与测试提效。</li>
-        <li><strong>多端测试架构与测试左移：</strong>精通 Web 管理台、Android/iOS 客户端与服务端全链路测试策略设计、复杂状态机与权限边界挖掘；具备提测分支代码 Diff 风险走读能力，擅长建立版本准入准出质量门禁与线上缺陷防漏测复盘机制。</li>
-        <li><strong>接口、数据与移动端专项：</strong>熟练开展 RESTful 接口深度测试（角色越权、幂等防重、异常容错、假 200 拦截）；熟练使用 <strong>Charles / Mitmproxy</strong> 抓包改包与弱网模拟、<strong>MySQL</strong> 复杂查询与落库一致性核查、<strong>Redis</strong> 缓存校验，以及 <strong>Android ADB / Monkey</strong>、Crash/ANR 日志定位与离线同步测试。</li>
-        <li><strong>自动化巡检与工程工具：</strong>熟练使用 <strong>Python、Playwright、Pytest</strong> 编写高稳定度巡检与接口验证工具（零定位符维护、后台接口敏感外泄监听）；熟悉 Linux 日志排查、Git 及 GitHub Actions / GitLab CI 自动化流水线集成。</li>
+        <li><strong>AI 应用与 MCP 工具验收：</strong>熟悉问答助手准确性（防超纲编造）、AI 生图内容合规、提示词越狱防范及 <strong>MCP 工具服务（读写权限隔离、写操作二次确认防误改）</strong>测试；能搭建专项评测集，结合确定性规则与 <code>LLM-as-a-Judge</code> 辅助判分做版本对比。</li>
+        <li><strong>Vibe Testing 测试提效：</strong>日常熟练使用 <strong>Codex / Antigravity</strong> 辅助拆解需求盲区、梳理代码改动影响面，并编写 <strong>Python / Playwright / Pytest</strong> 自动化巡检与接口校验脚本；注重<strong>人工复核并剔除 AI 脚本中的空壳假断言与漏测</strong>，熟悉 CI 基础门禁集成。</li>
+        <li><strong>测试左移与流程简化：</strong>习惯在需求评审阶段梳理状态流转与异常分支，制定轻量好用的提测准入清单；能通过浏览提测代码 Diff 与梳理公共页面多业务分支提前拦住明显隐患，减少重复返工。</li>
+        <li><strong>多端、接口与代码辅助排障：</strong>扎实的 RESTful 接口测试（双账号越权、幂等、<strong>假 200 识别</strong>与敏感字段检查）、<strong>Charles / Mitmproxy</strong> 抓包弱网模拟、<strong>MySQL / Redis</strong> 落库核查；熟悉 <strong>Android 双代真机（ADB 排障、系统兼容与静默升级、音视频中断恢复）</strong>及微信小程序测试，能结合前后端代码辅助定位疑难问题。</li>
       </ul>
     </section>
 
@@ -298,10 +298,10 @@ import { PROFILE } from '../data/siteData';
           <span class="r-date">2022.05 — 至今 · 北京</span>
         </div>
         <ul class="r-bullets">
-          <li><strong>从 0 到 1 搭建四端质量体系：</strong>独立统筹 Android 智能学习平板端、学管与运管双 Web 管理后台及服务端质量交付，制定提测准入标准、分级核心回归基线与上线准出机制，支撑百余次版本迭代平稳上线，显著收敛线上高危缺陷逃逸。</li>
-          <li><strong>自研 AI 问答与生图功能专项验收：</strong>负责公司自研教育问答助手及 <strong>AI 生图</strong>业务上线把关，围绕教材知识点准确性（防超纲编造）、少儿内容安全红线、生图敏感词过滤与防越狱套话设计专项回归用例，阻断提示词微调引发的隐蔽退化。</li>
-          <li><strong>测试左移与提测前风险走读：</strong>将质量介入前移至需求评审与提测环节，提前梳理状态流转、角色权限与禁用文案边界，结合代码分支 diff 核查在进测试环境前拦截免鉴权遗留、并发重复扣减及学习平板离线新进度被旧快照覆盖等高危隐患，显著减少返工与回归耗时。</li>
-          <li><strong>核心链路巡检与接口抓包核查：</strong>针对前端样式变动导致脚本易碎及 UI 断言盲区，采用语义定位优先的浏览器巡检并配合抓包审计接口负载与本地存储，捕获接口泄露 <code>payPwd</code> 等敏感字段及 <code>HTTP 200</code> 掩盖业务报错等隐患。</li>
+          <li><strong>AI 问答、生图与 MCP 工具验收（300+ 用例 · 拦截 20+ 次退化）：</strong>负责公司教育问答助手、<strong>AI 生图</strong>及内部 <strong>MCP 工具服务（20 项读写能力）</strong>上线把关；围绕教材防超纲、少儿内容合规与防越狱沉淀 <strong>300+ 条回归评测集</strong>（上线前累计拦下 <strong>20+ 次</strong>提示词与模型退化），并针对 MCP 服务完成读写权限隔离、<strong>写操作“先预览再二次确认”防误改</strong>及双账号交叉越权验证。</li>
+          <li><strong>Vibe Testing 日常测试提效（Codex / Antigravity）：</strong>在高密度迭代中落地 <strong>Vibe Testing</strong>，借助 <strong>Codex / Antigravity</strong> 辅助分析提测代码影响范围、补充边界用例，快速搭建浏览器<strong>语义定位巡检</strong>与接口批量校验脚本；坚持人工审查 AI 产出的测试代码（剔除无效假断言、补齐落库校验），配合抓包拦住敏感字段外泄与 <code>HTTP 200</code> 掩盖业务报错等问题。</li>
+          <li><strong>多端迭代质量统筹与终端专项（100+ 版本 · 0 合规/资损事故）：</strong>独立负责 <strong>Android 学习平板（新老双代机型）、家长端微信小程序、双 Web 管理后台及服务端</strong>全流程测试交付；落地轻量提测准入与分级回归清单，覆盖新老系统兼容、应用静默升级、音视频播放/录音切后台恢复及弱网断网兜底，支撑 <strong>100+ 次版本平稳发版，保持 0 起少儿内容合规与资损级重大事故</strong>。</li>
+          <li><strong>测试左移与结合代码定位疑难缺陷：</strong>将问题拦截前移至需求状态梳理与<strong>提测代码改动（Diff）浏览</strong>，在进测试环境前打回漏加权限校验、重复扣减与平板离线进度覆盖等隐患；遇到偶发缺陷时结合客户端/服务端代码与日志辅助定位原因（如排查网络连接复用异常导致的偶发卡加载、按公共页面业务分支补齐防漏测清单），减少沟通与返工成本。</li>
         </ul>
       </div>
 
@@ -314,23 +314,8 @@ import { PROFILE } from '../data/siteData';
           <span class="r-date">2020.04 — 2022.05 · 北京</span>
         </div>
         <ul class="r-bullets">
-          <li><strong>全流程版本质量交付：</strong>负责集团业务系统 Web 管理端与移动端 App 日常迭代测试，参与需求评审、测试计划与方案制定、用例编写评审及版本上线准出把控。</li>
-          <li><strong>接口联调与数据核查：</strong>针对核心业务链路开展前后端接口测试（正向流、边界值、权限校验与异常容错），结合 Charles 抓包改包与 MySQL 数据库落库核查精准定位缺陷归属。</li>
-          <li><strong>回归基线沉淀与线上跟进：</strong>组织跨端集成回归测试与线上问题复盘跟进，持续完善核心业务回归基线用例库，保障各阶段版本按期高质量交付。</li>
-        </ul>
-      </div>
-
-      <div class="r-entry">
-        <div class="r-entry-head">
-          <div>
-            <span class="r-org">51Talk 无忧英语</span> ·
-            <span class="r-role">测试工程师</span>
-          </div>
-          <span class="r-date">2018.05 — 2020.04 · 北京</span>
-        </div>
-        <ul class="r-bullets">
-          <li><strong>实时互动在线教室测试：</strong>负责 1v1 及小班互动课堂客户端（Android / iOS / Web）核心教学流程、双向白板信令同步、动态课件交互及音视频通话稳定性测试。</li>
-          <li><strong>弱网专项与兼容性治理：</strong>开展高丢包、延迟抖动、断网重连等弱网模拟测试及 40+ 主流移动机型兼容回归，配合研发采集日志定位修复客户端 Crash / ANR 问题，保障线上课堂低崩溃率运行。</li>
+          <li><strong>跨端版本测试与回归基线维护：</strong>负责集团业务系统 Web 管理后台与移动端 App 日常迭代测试、需求与用例评审，维护核心业务回归用例库并跟进线上问题复盘，保障版本按期平稳上线。</li>
+          <li><strong>接口权限联调与数据库落库核查：</strong>围绕核心业务流程开展前后端接口边界、角色权限隔离与异常容错测试，结合 Charles 抓包改包与 MySQL 落库核对，快速分清前后端问题归属。</li>
         </ul>
       </div>
     </section>
@@ -379,10 +364,10 @@ import { PROFILE } from '../data/siteData';
       <div class="r-entry" style="margin-bottom:0;">
         <div class="r-entry-head">
           <div>
-            <span class="r-org">北京理工大学（继续教育学院）</span> ·
-            <span class="r-role">计算机科学与技术 · 大专</span>
+            <span class="r-org">北京理工大学</span> ·
+            <span class="r-role">计算机应用技术 · 大专</span>
           </div>
-          <span class="r-date">2015.09 — 2018.06</span>
+          <span class="r-date">2018.03 — 2020.07</span>
         </div>
       </div>
     </section>

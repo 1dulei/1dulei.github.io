@@ -579,7 +579,7 @@ const essaysBase = isEn ? '/en/essays' : '/essays';
       <div class="hero-meta-pills">
         <span class="meta-chip">
           <span class="status-dot"></span>
-          {isEn ? PROFILE.locationEn : `${PROFILE.locationZh} · 8年测试经验`}
+          {isEn ? `${PROFILE.locationEn} · 6+ Years QA` : `${PROFILE.locationZh} · ${PROFILE.expYearsZh}`}
         </span>
         {HERO_TAGS.map((tag) => (
           <span class="meta-chip">{isEn ? tag.en : tag.zh}</span>

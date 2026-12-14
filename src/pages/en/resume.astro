@@ -5,7 +5,7 @@ import { PROFILE } from '../../data/siteData';
 
 <BaseLayout
   title="Resume · Du Lei — Senior QA Engineer · AI Quality & Multi-Platform QA"
-  description="Resume of Du Lei: 8+ years in Multi-Platform Software QA, Shift-Left Gates, and AI Feature Evaluation."
+  description="Resume of Du Lei: 6+ years in Multi-Platform Software QA, Shift-Left Gates, and AI Feature Evaluation."
   lang="en"
   currentPath="/resume"
   switchHref="/resume/"
@@ -243,10 +243,10 @@ import { PROFILE } from '../../data/siteData';
     <header class="r-header">
       <div>
         <h1 class="r-name">DU LEI</h1>
-        <div class="r-target">Senior QA Engineer · AI Quality Engineering &amp; Multi-Platform Test Architecture</div>
+        <div class="r-target">Senior QA Engineer · Multi-Platform Quality Lead / AI Evals &amp; Vibe Testing</div>
       </div>
       <div class="r-contact">
-        <div>8+ Years QA Experience ｜ Beijing, China (Phone in PDF)</div>
+        <div>6+ Years QA Experience ｜ Beijing, China (Phone in PDF)</div>
         <div>
           <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a> ｜
           <a href={PROFILE.githubUrl} target="_blank" rel="noopener">github.com/1dulei</a> ｜
@@ -258,17 +258,17 @@ import { PROFILE } from '../../data/siteData';
     <section class="r-sec">
       <h2 class="r-sec-title">Summary</h2>
       <p class="r-summary">
-        <strong>8+ years in Multi-Platform Software Quality Assurance &amp; Test Engineering</strong> (51Talk → Longfor Group → Hongben Tech). Experienced single-owner QA lead across Android learning tablets, dual Web consoles, backend APIs, and educational AI features. Focused on pragmatic defect prevention; re-implemented recurring QA pain points as three desensitized personal open-source tools: <strong>SpecGate</strong>, <strong>TracePilot</strong>, and <strong>EvalGate</strong>.
+        <strong>6+ years in Multi-Platform QA &amp; AI Application Testing</strong>. Experienced sole QA owning end-to-end quality from entry gates to release sign-off across <strong>100+ smooth releases (0 child-safety or financial-loss P0 incidents)</strong>; led release QA for educational Q&amp;A, AI image-gen, and internal MCP tool services with a <strong>300+ case regression suite catching 20+ pre-release regressions</strong>; daily practitioner of <strong>Vibe Testing</strong> via <strong>Codex / Antigravity</strong> and author of 3 desensitized open-source QA tools.
       </p>
     </section>
 
     <section class="r-sec">
       <h2 class="r-sec-title">Core QA Competencies</h2>
       <ul class="r-skill-list">
-        <li><strong>AI Feature Evaluation &amp; Safety:</strong> End-to-end QA for in-house Q&amp;A Agents and AI image generation; textbook groundedness / hallucination checks, child-safety &amp; sensitive-prompt filtering, prompt-injection / jailbreak red-teaming, and prompt iteration regression diffs.</li>
-        <li><strong>Test Architecture &amp; Shift-Left QA:</strong> Multi-platform test strategy design, PRD state-machine &amp; permission boundary analysis, pre-staging Git diff risk walkthroughs, release sign-off gates, and production escape postmortems.</li>
-        <li><strong>API, Data &amp; Mobile Specialized QA:</strong> Deep RESTful API testing (auth bypass, idempotency, false-200 detection), Charles / Mitmproxy packet inspection &amp; weak-network simulation, MySQL data consistency checks, Redis validation, Android ADB / Monkey / Crash &amp; ANR triage, and offline sync verification.</li>
-        <li><strong>Pragmatic Automation &amp; Tooling:</strong> Python, Playwright, Pytest (semantic-locator flows &amp; passive API leak inspection), Linux log triage, Git, and GitHub Actions / GitLab CI quality gates.</li>
+        <li><strong>AI App &amp; MCP Tool QA:</strong> Release testing for Q&amp;A groundedness, AI image-gen child safety, prompt-injection defenses, and <strong>MCP tool services (read/write permission isolation &amp; two-step write confirmation)</strong>; benchmark design with deterministic checks + <code>LLM-as-a-Judge</code> regression diffs.</li>
+        <li><strong>Vibe Testing &amp; QA Tooling:</strong> Daily use of <strong>Codex / Antigravity</strong> for PRD edge-case discovery, diff impact review, and <strong>Python / Playwright / Pytest</strong> script authoring; careful manual review of AI-generated tests to remove empty assertions and missed checks; CI gate integration.</li>
+        <li><strong>Shift-Left &amp; Practical Process:</strong> Early state-flow review during PRD discussions, lightweight staging entry checklists, pre-QA code diff browsing, and shared-screen branch checklists to catch obvious defects early and reduce rework.</li>
+        <li><strong>Multi-Platform, API &amp; Code-Assisted Triage:</strong> RESTful API testing (dual-account auth, idempotency, <strong>false-200 detection</strong>, payload leak checks), <strong>Charles / Mitmproxy</strong> weak-net tests, <strong>MySQL / Redis</strong> verification, <strong>dual-generation Android tablet QA</strong> (ADB logs, OS compatibility, silent OTA, media lifecycle), WeChat Mini-Program QA, and code-assisted root-cause triage.</li>
       </ul>
     </section>
 
@@ -284,10 +284,10 @@ import { PROFILE } from '../../data/siteData';
           <span class="r-date">May 2022 — Present · Beijing</span>
         </div>
         <ul class="r-bullets">
-          <li><strong>0-to-1 Multi-Platform Quality System:</strong> Independently owned QA governance across Android learning tablets, dual Vue management consoles, and backend services—establishing staging entry criteria, tiered regression baselines, and release sign-off checklists across 100+ iterative releases.</li>
-          <li><strong>In-House AI Feature QA:</strong> Led release verification for the company's educational Q&amp;A assistant and AI image-generation features—testing textbook factual accuracy, child-safety compliance, unsafe prompt filtering, and prompt-injection defenses across prompt revisions.</li>
-          <li><strong>Shift-Left Risk Reviews:</strong> Moved QA engagement upstream into PRD reviews and pre-staging diff walkthroughs, catching leftover auth bypasses, duplicate deductions, and tablet offline progress overwrites before staging.</li>
-          <li><strong>Pragmatic Browser &amp; API Inspection:</strong> Replaced high-churn CSS-selector scripts with semantic-locator browser checks paired with API payload and storage inspection, catching leaked <code>payPwd</code> fields and <code>HTTP 200</code> masked business failures.</li>
+          <li><strong>AI Q&amp;A, Image-Gen &amp; MCP Service QA (300+ Cases · 20+ Regressions Caught):</strong> Owned release testing for educational Q&amp;A, <strong>AI image generation</strong>, and an internal <strong>20-tool MCP service</strong>; built a <strong>300+ case regression suite</strong> for textbook groundedness, child safety, and jailbreak resistance (catching <strong>20+ pre-release regressions</strong>), and verified MCP permission isolation, <strong>preview-then-confirm write safeguards</strong>, and dual-account cross-tenant access blocks.</li>
+          <li><strong>Daily Vibe Testing Workflow (Codex / Antigravity):</strong> Applied <strong>Vibe Testing</strong> in fast release cycles using <strong>Codex / Antigravity</strong> to map code-change impact, expand edge cases, and build <strong>semantic-locator browser checks</strong> and batch API scripts; manually reviewed AI-written tests to strip weak assertions, catching leaked sensitive fields and <code>HTTP 200</code> masked errors.</li>
+          <li><strong>Multi-Platform Release Ownership (100+ Releases · 0 Compliance/Loss P0s):</strong> Sole QA across <strong>dual-generation Android tablets, parent WeChat Mini-Program, dual Web consoles, and backend APIs</strong>; maintained practical entry gates covering Android OS compatibility, silent upgrades, media/recording background recovery, and offline fallbacks across <strong>100+ releases with 0 child-safety or financial-loss P0 incidents</strong>.</li>
+          <li><strong>Shift-Left &amp; Code-Assisted Defect Triage:</strong> Caught missing auth checks, duplicate deductions, and offline progress overwrites early through PRD state reviews and <strong>pre-QA diff browsing</strong>; combined client/server code reading with logs to pinpoint intermittent issues (e.g., connection-reuse loading hangs and shared-page multi-branch regression checklists).</li>
         </ul>
       </div>
 
@@ -300,23 +300,8 @@ import { PROFILE } from '../../data/siteData';
           <span class="r-date">Apr 2020 — May 2022 · Beijing</span>
         </div>
         <ul class="r-bullets">
-          <li><strong>Iterative Release QA:</strong> Owned full-cycle testing across enterprise Web management consoles and mobile apps, participating in requirement reviews, test planning, case design, and release sign-off.</li>
-          <li><strong>API &amp; Database Verification:</strong> Executed RESTful API integration tests (boundary cases, role permissions, fault handling) combined with Charles packet inspection and MySQL persistence verification for accurate defect triage.</li>
-          <li><strong>Regression Baseline Governance:</strong> Led cross-platform integration regression and post-release defect reviews to continuously strengthen core regression suites.</li>
-        </ul>
-      </div>
-
-      <div class="r-entry">
-        <div class="r-entry-head">
-          <div>
-            <span class="r-org">51Talk Online Education (NYSE: COE)</span> ·
-            <span class="r-role">QA Engineer</span>
-          </div>
-          <span class="r-date">May 2018 — Apr 2020 · Beijing</span>
-        </div>
-        <ul class="r-bullets">
-          <li><strong>Real-Time Interactive Classroom QA:</strong> Tested 1v1 and small-group online classroom clients (Android / iOS / Web), covering bidirectional whiteboard sync, dynamic courseware, and live RTC audio/video stability.</li>
-          <li><strong>Weak-Network &amp; Mobile Compatibility:</strong> Executed packet-loss, jitter, and reconnect simulations alongside 40+ device compatibility matrices, collaborating on Crash/ANR log diagnosis to maintain low production crash rates.</li>
+          <li><strong>Cross-Platform Release QA &amp; Regression Baselines:</strong> Handled iterative testing, requirement/case reviews, and core regression suite maintenance across enterprise Web consoles and mobile apps, following up on production feedback for smooth releases.</li>
+          <li><strong>API Permission &amp; Database Verification:</strong> Executed API boundary, role-permission, and fault-tolerance testing paired with Charles packet inspection and MySQL persistence checks to quickly isolate frontend vs. backend defects.</li>
         </ul>
       </div>
     </section>
@@ -363,10 +348,10 @@ import { PROFILE } from '../../data/siteData';
       <div class="r-entry" style="margin-bottom:0;">
         <div class="r-entry-head">
           <div>
-            <span class="r-org">Beijing Institute of Technology (Continuing Education)</span> ·
-            <span class="r-role">Associate Degree in Computer Science &amp; Technology</span>
+            <span class="r-org">Beijing Institute of Technology</span> ·
+            <span class="r-role">Associate Degree in Computer Application Technology</span>
           </div>
-          <span class="r-date">2015.09 — 2018.06</span>
+          <span class="r-date">2018.03 — 2020.07</span>
         </div>
       </div>
     </section>
